@@ -209,6 +209,7 @@ The internet is filled with amazing websites, here I have handpicked some of my 
 * [Lorem Picsum](https://picsum.photos/) _Filler photos_
 * [Get Waves](https://getwaves.io/) _Wave Pattern Generator_
 * [Pattern Monster](https://pattern.monster/) _Pattern Generator_
+* [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) _Cloud background with lightning flashes and a WGSL viewer_
 * [Hacker Typer](https://hackertyper.com/) _Just a cool website to look like a hacker_
 * [Piktochart](https://piktochart.com/) _Infographic maker_
 
